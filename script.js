@@ -69,11 +69,13 @@ document.addEventListener("DOMContentLoaded", function(){
 
         document.getElementById(tabId).classList.add("active"); //adding active class in the class list of the tab content
         document.querySelector(`button[data-id = "${tabId}"]`).classList.add("active");     //adding active class in the class list of the tab button - here we added the attribute to the tab buttons using set attribute
-
+        
 
     }
 
     }
     render();
+    document.getElementById(activeTab).classList.add("active");
+    document.querySelector(`button[data-id = "${activeTab}"]`).classList.add("active"); 
 
 })
